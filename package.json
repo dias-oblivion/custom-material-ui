@@ -1,6 +1,6 @@
 {
   "name": "@dias-oblivion/custom-material-ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Biblioteca de componentes React customizados baseados em Material UI",
   "author": "dias-oblivion",
   "license": "MIT",
@@ -50,7 +50,7 @@
     "url": "https://github.com/dias-oblivion/custom-material-ui"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^4.1.3",

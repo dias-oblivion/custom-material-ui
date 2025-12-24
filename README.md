@@ -111,6 +111,54 @@ Botão customizado com animações e estilos adicionais.
 **Props do Material UI:**
 - Todas as props do [Button do Material UI](https://mui.com/material-ui/api/button/)
 
+### TextField
+
+Campo de entrada customizado com animações e bordas arredondadas.
+
+**Props Customizadas:**
+- `pulse?: boolean` - Adiciona animação de pulso
+- `rounded?: boolean` - Input totalmente arredondado
+
+**Props do Material UI:**
+- Todas as props do [TextField do Material UI](https://mui.com/material-ui/api/text-field/)
+
+### Card
+
+Cartão customizado com efeitos hover e animações.
+
+**Props Customizadas:**
+- `pulse?: boolean` - Adiciona animação de pulso
+- `hoverable?: boolean` - Adiciona efeito hover com elevação
+- `bordered?: boolean` - Adiciona borda ao card
+
+**Props do Material UI:**
+- Todas as props do [Card do Material UI](https://mui.com/material-ui/api/card/)
+
+### Alert
+
+Alerta customizado com animações e bordas destacadas.
+
+**Props Customizadas:**
+- `pulse?: boolean` - Adiciona animação de pulso
+- `bordered?: boolean` - Adiciona borda destacada na cor da severidade
+
+**Props do Material UI:**
+- Todas as props do [Alert do Material UI](https://mui.com/material-ui/api/alert/)
+
+### Avatar
+
+Avatar customizado com bordas coloridas e badges de status.
+
+**Props Customizadas:**
+- `pulse?: boolean` - Adiciona animação de pulso
+- `bordered?: boolean` - Adiciona borda ao avatar
+- `borderColor?: 'primary' | 'secondary' | 'success' | 'error' | 'warning' | 'info'` - Cor da borda
+- `badge?: boolean` - Adiciona badge de status
+- `badgeColor?: 'primary' | 'secondary' | 'success' | 'error' | 'warning' | 'info' | 'default'` - Cor do badge
+
+**Props do Material UI:**
+- Todas as props do [Avatar do Material UI](https://mui.com/material-ui/api/avatar/)
+
 ## 🎨 Design Tokens
 
 A biblioteca exporta tokens de design que você pode usar em seus projetos:

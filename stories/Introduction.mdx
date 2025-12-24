@@ -1,0 +1,84 @@
+import { Meta } from '@storybook/addon-docs/blocks'
+
+<Meta title="Introduction" />
+
+# Custom Material UI
+
+Biblioteca de componentes React customizados baseados em **Material UI**.
+
+## 🎨 Design System
+
+Esta biblioteca possui um Design System completo com tokens centralizados.
+
+### Cor Principal
+**Azul (#1976d2)** - Light Theme
+
+### Características
+- ✅ Design System com tokens centralizados
+- ✅ Storybook para documentação visual
+- ✅ Build otimizado para publicação
+- ✅ TypeScript
+- ✅ Suporte a temas (light/dark)
+- ✅ Componentes customizados com props adicionais
+
+## 🚀 Instalação
+
+```bash
+yarn add @dias-oblivion/custom-material-ui
+```
+
+ou
+
+```bash
+npm install @dias-oblivion/custom-material-ui
+```
+
+## 📖 Uso Básico
+
+```tsx
+import { Button } from '@dias-oblivion/custom-material-ui'
+import { theme } from '@dias-oblivion/custom-material-ui/theme'
+import { ThemeProvider } from '@mui/material/styles'
+
+function App() {
+  return (
+    <ThemeProvider theme={theme}>
+      <Button variant="contained" color="primary">
+        Hello World
+      </Button>
+    </ThemeProvider>
+  )
+}
+```
+
+## 🧩 Componentes
+
+Explore os componentes disponíveis na barra lateral.
+
+### Componentes Disponíveis
+
+- **Button** - Botão customizado com animações e estilos adicionais
+
+### Em Desenvolvimento
+
+Mais componentes serão adicionados em breve!
+
+## 🎨 Theme
+
+Você pode importar o tema customizado da biblioteca:
+
+```tsx
+import { theme, tokens } from '@dias-oblivion/custom-material-ui/theme'
+
+// Use os tokens diretamente
+const myColor = tokens.colors.primary.main
+
+// Ou use o theme com ThemeProvider
+<ThemeProvider theme={theme}>
+  {/* Seus componentes */}
+</ThemeProvider>
+```
+
+## 📝 Licença
+
+MIT
